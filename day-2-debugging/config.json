@@ -1,0 +1,5 @@
+{
+    "database_path": "app_data.db",
+    "api_timeout": 30,
+    "debug_mode": false
+}
