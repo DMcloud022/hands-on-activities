@@ -10,23 +10,23 @@
 
 ### Day 1 Participants
 ```bash
-git clone <repository-url> -b day-1-release
+git clone <repository-url> -b architecture-research
 # or use main branch (contains Day 1 content)
 ```
 
 ### Day 2 Participants  
 ```bash
-git clone <repository-url> -b day-2-release
+git clone <repository-url> -b debugging-workshop
 ```
 
 ### Day 3 Participants
 ```bash
-git clone <repository-url> -b day-3-release
+git clone <repository-url> -b code-modernization
 ```
 
 ### Day 4 Participants
 ```bash
-git clone <repository-url> -b day-4-release
+git clone <repository-url> -b rapid-prototyping
 ```
 
 ## Daily Activities
